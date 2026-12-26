@@ -1,4 +1,4 @@
-package main // import "vimagination.zapto.org/justification"
+package main
 
 import (
 	"context"
